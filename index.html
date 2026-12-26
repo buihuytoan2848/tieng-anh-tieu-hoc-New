@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Nghe &amp; Thi Thử Tiếng Anh Lớp 1 Miễn Phí (Tự Sinh Đề Mới)</title>
+<meta name="description" content="Trang web luyện nghe và làm đề thi Tiếng Anh lớp 1 miễn phí cho bé. Tự động tạo đề mới không giới hạn, giọng đọc tiếng Anh bản xứ và chấm điểm tự động.">
+    <style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f9ff; color: #0f172a; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #0284c7, #2563eb); color: #ffffff; padding: 20px 16px; text-align: center; box-shadow: 0 4px 12px rgba(2,132,199,0.25); }
+  header h1 { margin: 0 0 6px 0; font-size: 24px; }
+  header p { margin: 0; font-size: 15px; opacity: 0.95; }
+  .container { max-width: 860px; margin: 18px auto; padding: 0 14px; }
+  
+  .test-nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 16px; }
+  .test-tab { background: #ffffff; border: 2px solid #0284c7; color: #0284c7; padding: 10px 18px; border-radius: 999px; font-weight: bold; font-size: 15px; cursor: pointer; transition: 0.2s; }
+  .test-tab.active, .test-tab:hover { background: #0284c7; color: #ffffff; }
+  .test-tab.random-btn { background: #16a34a; border-color: #15803d; color: #ffffff; }
+  .test-tab.random-btn:hover { background: #15803d; }
+
+  .ad-slot { background: #e2e8f0; border: 1px dashed #94a3b8; border-radius: 10px; padding: 12px; text-align: center; color: #64748b; font-size: 13px; margin: 16px 0; min-height: 70px; display: flex; align-items: center; justify-content: center; }
+
+  .card { background: #ffffff; border-radius: 16px; padding: 20px; margin-bottom: 18px; box-shadow: 0 4px 12px rgba(15,23,42,0.06); border: 1px solid #e0f2fe; }
+  .card h2 { margin-top: 0; font-size: 19px; color: #0369a1; border-bottom: 2px solid #e0f2fe; padding-bottom: 8px; }
+  
+  .speak-btn { background: #16a34a; color: #ffffff; border: none; padding: 8px 16px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .speak-btn.slow { background: #d97706; }
+  .speak-btn:active { transform: scale(0.97); }
+
+  .q-item { padding: 12px; border-radius: 12px; background: #f8fafc; margin-bottom: 12px; border: 1px solid #e2e8f0; }
+  .q-title { font-weight: bold; font-size: 16px; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .options { display: flex; gap: 10px; flex-wrap: wrap; }
+  .opt-btn { background: #ffffff; border: 2px solid #cbd5e1; padding: 8px 16px; border-radius: 10px; font-size: 16px; font-weight: 600; cursor: pointer; transition: 0.15s; }
+  .opt-btn.selected { background: #dbeafe; border-color: #2563eb; color: #1d4ed8; }
+  .opt-btn.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #15803d !important; }
+  .opt-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #b91c1c !important; }
+
+  .scramble-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px; background: #f8fafc; border-radius: 12px; margin-bottom: 10px; }
+  .emoji-big { font-size: 36px; }
+  .scramble-letters { font-weight: bold; color: #d97706; letter-spacing: 3px; font-size: 18px; background: #fef3c7; padding: 4px 10px; border-radius: 8px; }
+  .word-input { padding: 8px 12px; font-size: 17px; border: 2px solid #94a3b8; border-radius: 10px; width: 150px; text-transform: lowercase; font-weight: bold; }
+
+  .explain { display: none; margin-top: 8px; font-size: 14px; color: #15803d; background: #f0fdf4; padding: 8px 12px; border-radius: 8px; border-left: 4px solid #16a34a; }
+  .submit-area { text-align: center; margin: 24px 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .submit-btn { background: #2563eb; color: #ffffff; border: none; padding: 14px 36px; font-size: 18px; font-weight: bold; border-radius: 14px; cursor: pointer; box-shadow: 0 6px 16px rgba(37,99,235,0.3); }
+  .score-box { display: none; width: 100%; background: #ffffff; border: 3px solid #16a34a; border-radius: 16px; padding: 20px; text-align: center; }
+  .score-box h3 { margin: 0 0 8px 0; font-size: 24px; color: #15803d; }
+
+  footer { text-align: center; padding: 24px 16px; color: #64748b; font-size: 14px; border-top: 1px solid #cbd5e1; margin-top: 30px; background: #ffffff; }
+    </style>
+    </head>
+    <body>
+
+    <header>
+      <h1>🎧 Luyện Nghe &amp; Thi Thử Tiếng Anh Lớp 1</h1>
+      <p>Kho đề tự động sinh mới vô hạn • Giọng đọc bản xứ &amp; Chấm điểm tự động</p>
+    </header>
+
+<div class="container">
+  <div class="test-nav">
+    <button class="test-tab active" onclick="loadPreset(0, this)">📘 Đề Mẫu 1</button>
+    <button class="test-tab" onclick="loadPreset(1, this)">📗 Đề Mẫu 2</button>
+    <button class="test-tab random-btn" onclick="generateRandomTest(this)">🎲 Tạo Đề Ngẫu Nhiên Mới</button>
+      </div>
+
+  <!-- VI TRI QUANG CAO GOOGLE ADSENSE SO 1 -->
+  <div class="ad-slot" id="adsense-top">
+        <span>Không gian quảng cáo (Google AdSense Top Banner)</span>
+      </div>
+
+  <div id="quiz-container"></div>
+
+  <!-- VI TRI QUANG CAO GOOGLE ADSENSE SO 2 -->
+  <div class="ad-slot" id="adsense-bottom">
+        <span>Không gian quảng cáo (Google AdSense Bottom Banner)</span>
+      </div>
+
+  <div class="submit-area">
+    <button class="submit-btn" onclick="gradeQuiz()">✅ Nộp Bài &amp; Xem Điểm</button>
+    <div class="score-box" id="score-box">
+      <h3 id="score-text"></h3>
+      <p id="score-msg"></p>
+      <button class="test-tab random-btn" style="margin-top:10px;" onclick="generateRandomTest(null)">🎲 Làm Tiếp Đề Mới Khác</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p><strong>Kho Học Liệu &amp; Trò Chơi Giáo Dục Miễn Phí Cho Bé</strong></p>
+      <p>Luyện nghe Tiếng Anh Tiểu Học • Sách Tô Màu &amp; Trò Chơi Tư Duy</p>
+    </footer>
+
+    <script>
+// KHO DU LIEU TU VUNG & MAU CAU LOP 1 DE TU DONG SINH DE VO HAN
+const VOCAB_POOL = [
+  { word: "pen", vi: "bút mực", emoji: "🖊️", sentence: "This is my pen.", sVi: "Đây là cái bút mực của tớ." },
+  { word: "pencil", vi: "bút chì", emoji: "✏️", sentence: "I have a pencil.", sVi: "Tớ có một chiếc bút chì." },
+  { word: "book", vi: "quyển sách", emoji: "📖", sentence: "Open your book.", sVi: "Hãy mở sách của bạn ra." },
+  { word: "bag", vi: "cặp sách", emoji: "🎒", sentence: "This is my school bag.", sVi: "Đây là cặp đi học của tớ." },
+  { word: "cake", vi: "bánh kem", emoji: "🎂", sentence: "I like birthday cake.", sVi: "Tớ thích bánh sinh nhật." },
+  { word: "fish", vi: "con cá", emoji: "🐟", sentence: "Look at the fish.", sVi: "Nhìn con cá kìa." },
+  { word: "duck", vi: "con vịt", emoji: "🦆", sentence: "There is a yellow duck.", sVi: "Có một chú vịt màu vàng." },
+  { word: "goat", vi: "con dê", emoji: "🐐", sentence: "The goat is in the garden.", sVi: "Con dê đang ở trong vườn." },
+  { word: "cat", vi: "con mèo", emoji: "🐱", sentence: "I have a cute cat.", sVi: "Tớ có một chú mèo dễ thương." },
+  { word: "dog", vi: "con chó", emoji: "🐶", sentence: "The dog is running.", sVi: "Chú chó đang chạy." },
+  { word: "bike", vi: "xe đạp", emoji: "🚲", sentence: "It is a blue bike.", sVi: "Đó là một chiếc xe đạp màu xanh." },
+  { word: "car", vi: "xe ô tô", emoji: "🚗", sentence: "It is a red car.", sVi: "Đó là một chiếc ô tô màu đỏ." },
+  { word: "apple", vi: "quả táo", emoji: "🍎", sentence: "I have a red apple.", sVi: "Tớ có một quả táo đỏ." },
+  { word: "milk", vi: "sữa tươi", emoji: "🥛", sentence: "I like drinking milk.", sVi: "Tớ thích uống sữa." },
+  { word: "chicken", vi: "thịt gà", emoji: "🍗", sentence: "I like chicken and chips.", sVi: "Tớ thích thịt gà và khoai tây chiên." },
+  { word: "chips", vi: "khoai tây chiên", emoji: "🍟", sentence: "The chips are yummy.", sVi: "Khoai tây chiên thật ngon." },
+  { word: "door", vi: "cái cửa", emoji: "🚪", sentence: "Close the door, please.", sVi: "Làm ơn đóng cửa lại." },
+  { word: "cup", vi: "cái tách", emoji: "☕", sentence: "This is a white cup.", sVi: "Đây là một cái tách màu trắng." },
+  { word: "hat", vi: "cái mũ", emoji: "🎩", sentence: "Put on your hat.", sVi: "Hãy đội mũ của bạn vào." },
+  { word: "ball", vi: "quả bóng", emoji: "⚽", sentence: "I have a big ball.", sVi: "Tớ có một quả bóng to." },
+  { word: "monkey", vi: "con khỉ", emoji: "🐒", sentence: "Look at the funny monkey.", sVi: "Nhìn chú khỉ ngộ nghĩnh kìa." },
+  { word: "horse", vi: "con ngựa", emoji: "🐴", sentence: "There is a brown horse.", sVi: "Có một con ngựa màu nâu." },
+  { word: "banana", vi: "quả chuối", emoji: "🍌", sentence: "The monkey likes bananas.", sVi: "Chú khỉ thích ăn chuối." },
+  { word: "sun", vi: "mặt trời", emoji: "☀️", sentence: "The sun is bright.", sVi: "Mặt trời thật rực rỡ." }
+];
+
+const PRESET_TESTS = [
+  {
+    title: "Đề Thi Mẫu Số 1 - Tiếng Anh Lớp 1 (Học Kì 1)",
+    ex1: [
+      { audio: "Number one. Pen.", visual: "✏️ (Cây bút chì)", ans: "✗", exp: "Audio đọc 'Pen' (bút mực), nhưng hình là bút chì (pencil) -> Chọn ✗." },
+      { audio: "Number two. Cake.", visual: "🎂 (Cái bánh kem)", ans: "✔", exp: "Audio đọc 'Cake' (cái bánh), khớp với hình -> Chọn ✔." },
+      { audio: "Number three. Fish.", visual: "🐟 (Con cá)", ans: "✔", exp: "Audio đọc 'Fish' (con cá), khớp với hình -> Chọn ✔." },
+      { audio: "Number four. Duck.", visual: "🐐 (Con dê)", ans: "✗", exp: "Audio đọc 'Duck' (con vịt), nhưng hình là con dê (goat) -> Chọn ✗." }
+    ],
+    ex2: [
+      { audio: "This is a can.", visual: "🥫 (Một lon nước)", ans: "True", exp: "Câu đọc: 'This is a can' (Đây là một cái lon) -> Đúng (True)." },
+      { audio: "I like chicken.", visual: "🥛 (Ly sữa tươi)", ans: "False", exp: "Câu đọc: 'I like chicken' (Tớ thích thịt gà), hình là sữa (milk) -> Sai (False)." },
+      { audio: "Touch your hair.", visual: "🙌 (Hai bàn tay)", ans: "False", exp: "Câu đọc: 'Touch your hair' (Chạm vào tóc), hình là bàn tay (hand) -> Sai (False)." }
+    ],
+    ex3: [
+      { emoji: "🚲", hint: "k / b / i / e", ans: "bike", exp: "bike: chiếc xe đạp" },
+      { emoji: "🐶", hint: "g / o / d", ans: "dog", exp: "dog: con chó" },
+      { emoji: "📖", hint: "o / o / b / k", ans: "book", exp: "book: quyển sách" },
+      { emoji: "🍟", hint: "p / s / c / h / i", ans: "chips", exp: "chips: khoai tây chiên" }
+    ],
+    ex4: [
+      { prompt: "🚗 It's a red ______.", opts: ["door", "book", "car"], ans: "car", exp: "car: xe ô tô (It's a red car: Đó là một chiếc ô tô màu đỏ)." },
+      { prompt: "🦆 There's a ______.", opts: ["cat", "dog", "duck"], ans: "duck", exp: "duck: con vịt (There's a duck: Có một con vịt)." },
+      { prompt: "👧 This is a ______.", opts: ["girl", "goat", "head"], ans: "girl", exp: "girl: cô bé (This is a girl: Đây là một cô bé)." }
+    ]
+  },
+  {
+    title: "Đề Thi Mẫu Số 2 - Tiếng Anh Lớp 1 (Học Kì 1)",
+    ex1: [
+      { audio: "Number one. Apple.", visual: "🍎 (Quả táo đỏ)", ans: "✔", exp: "Audio đọc 'Apple' (quả táo), khớp với hình -> Chọn ✔." },
+      { audio: "Number two. Cat.", visual: "🐴 (Con ngựa)", ans: "✗", exp: "Audio đọc 'Cat' (con mèo), hình là con ngựa (horse) -> Chọn ✗." },
+      { audio: "Number three. Hat.", visual: "🎩 (Cái mũ)", ans: "✔", exp: "Audio đọc 'Hat' (cái mũ), khớp với hình -> Chọn ✔." },
+      { audio: "Number four. Bag.", visual: "🚪 (Cái cửa)", ans: "✗", exp: "Audio đọc 'Bag' (cái cặp sách), hình là cái cửa (door) -> Chọn ✗." }
+    ],
+    ex2: [
+      { audio: "I have a red ball.", visual: "⚽ (Quả bóng)", ans: "True", exp: "Câu đọc: 'I have a red ball' (Tớ có một quả bóng) -> Đúng (True)." },
+      { audio: "Look at the monkey.", visual: "🐒 (Chú khỉ)", ans: "True", exp: "Câu đọc: 'Look at the monkey' (Nhìn chú khỉ kìa) -> Đúng (True)." },
+      { audio: "This is my mother.", visual: "👦 (Một cậu bé)", ans: "False", exp: "Câu đọc: 'This is my mother' (Đây là mẹ của tớ), hình là cậu bé -> Sai (False)." }
+    ],
+    ex3: [
+      { emoji: "🐱", hint: "t / a / c", ans: "cat", exp: "cat: con mèo" },
+      { emoji: "🎩", hint: "t / h / a", ans: "hat", exp: "hat: cái mũ" },
+      { emoji: "🚪", hint: "r / o / o / d", ans: "door", exp: "door: cái cửa ra vào" },
+      { emoji: "☕", hint: "p / u / c", ans: "cup", exp: "cup: cái tách / cốc" }
+    ],
+    ex4: [
+      { prompt: "🍎 I have an ______.", opts: ["apple", "fish", "pen"], ans: "apple", exp: "apple: quả táo (I have an apple: Tớ có một quả táo)." },
+      { prompt: "🐴 There's a ______ in the garden.", opts: ["duck", "horse", "cup"], ans: "horse", exp: "horse: con ngựa (There's a horse in the garden: Có một con ngựa trong vườn)." },
+      { prompt: "🥛 I like ______.", opts: ["milk", "door", "bike"], ans: "milk", exp: "milk: sữa (I like milk: Tớ thích uống sữa)." }
+    ]
+  }
+];
+
+let currentTest = null;
+let userAnswers = {};
+let randomCount = 0;
+
+function shuffle(arr) {
+  return [...arr].sort(() => Math.random() - 0.5);
+}
+
+function generateRandomTest(btn) {
+  randomCount++;
+  document.querySelectorAll('.test-tab').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+
+  const pool = shuffle(VOCAB_POOL);
+  const numNames = ["Number one.", "Number two.", "Number three.", "Number four."];
+
+  // Sinh ngau nhien Bai 1 (4 cau nghe tu vung)
+  const ex1 = [];
+  for (let i = 0; i < 4; i++) {
+    const item = pool[i];
+    const isMatch = Math.random() < 0.5;
+    const other = pool[i + 10];
+    if (isMatch) {
+      ex1.push({
+        audio: `${numNames[i]} ${item.word}.`,
+        visual: `${item.emoji} (${item.vi})`,
+        ans: "✔",
+        exp: `Audio đọc '${item.word}' (${item.vi}), khớp với hình -> Chọn ✔.`
+      });
+    } else {
+      ex1.push({
+        audio: `${numNames[i]} ${item.word}.`,
+        visual: `${other.emoji} (${other.vi})`,
+        ans: "✗",
+        exp: `Audio đọc '${item.word}' (${item.vi}), nhưng hình là ${other.vi} (${other.word}) -> Chọn ✗.`
+      });
+    }
+  }
+
+  // Sinh ngau nhien Bai 2 (3 cau nghe cau)
+  const ex2 = [];
+  for (let i = 4; i < 7; i++) {
+    const item = pool[i];
+    const isMatch = Math.random() < 0.5;
+    const other = pool[i + 10];
+    if (isMatch) {
+      ex2.push({
+        audio: item.sentence,
+        visual: `${item.emoji} (${item.vi})`,
+        ans: "True",
+        exp: `Câu đọc: '${item.sentence}' (${item.sVi}) -> Đúng (True).`
+      });
+    } else {
+      ex2.push({
+        audio: item.sentence,
+        visual: `${other.emoji} (${other.vi})`,
+        ans: "False",
+        exp: `Câu đọc: '${item.sentence}' (${item.sVi}), nhưng hình là ${other.vi} -> Sai (False).`
+      });
+    }
+  }
+
+  // Sinh ngau nhien Bai 3 (4 cau sap xep chu cai)
+  const ex3 = [];
+  for (let i = 7; i < 11; i++) {
+    const item = pool[i];
+    let letters = item.word.split('');
+    let scrambled = shuffle(letters);
+    if (scrambled.join('') === item.word) scrambled.reverse();
+    ex3.push({
+      emoji: item.emoji,
+      hint: scrambled.join(' / '),
+      ans: item.word,
+      exp: `${item.word}: ${item.vi}`
+    });
+  }
+
+  // Sinh ngau nhien Bai 4 (3 cau chon tu)
+  const ex4 = [];
+  for (let i = 11; i < 14; i++) {
+    const item = pool[i];
+    const d1 = pool[i + 5].word;
+    const d2 = pool[i + 6].word;
+    const opts = shuffle([item.word, d1, d2]);
+    const blankSentence = item.sentence.replace(new RegExp(item.word, 'i'), '______');
+    ex4.push({
+      prompt: `${item.emoji} ${blankSentence}`,
+      opts: opts,
+      ans: item.word,
+      exp: `${item.word}: ${item.vi} (${item.sentence} - ${item.sVi})`
+    });
+  }
+
+  renderTest({
+    title: `🎲 Đề Luyện Nghe Ngẫu Nhiên #${randomCount} - Tiếng Anh Lớp 1`,
+    ex1, ex2, ex3, ex4
+  });
+}
+
+function loadPreset(idx, btn) {
+  document.querySelectorAll('.test-tab').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderTest(PRESET_TESTS[idx]);
+}
+
+function speakText(txt, rate = 0.95) {
+  if (!('speechSynthesis' in window)) {
+    alert("Trình duyệt của bạn chưa hỗ trợ đọc giọng nói. Hãy mở bằng Chrome hoặc Edge!");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(txt);
+  u.lang = 'en-US';
+  u.rate = rate;
+  window.speechSynthesis.speak(u);
+}
+
+function renderTest(t) {
+  currentTest = t;
+  userAnswers = {};
+  document.getElementById('score-box').style.display = 'none';
+
+  let html = `<h2 style="text-align:center; color:#1e3a8a;">${t.title}</h2>`;
+
+  html += `<div class="card"><h2>Exercise 1: Listen and tick (✔) or cross (✗) (Nghe và chọn Đúng/Sai)</h2>`;
+  t.ex1.forEach((q, i) => {
+    const qid = `ex1_${i}`;
+    html += `
+      <div class="q-item" id="box_${qid}">
+        <div class="q-title">
+          <span>Câu ${i+1}: ${q.visual}</span>
+          <button class="speak-btn" onclick="speakText('${q.audio.replace(/'/g, "\'")}', 0.95)">🔊 Nghe</button>
+          <button class="speak-btn slow" onclick="speakText('${q.audio.replace(/'/g, "\'")}', 0.65)">🐢 Nghe chậm</button>
+        </div>
+        <div class="options">
+          <button class="opt-btn" onclick="selectOpt('${qid}', '✔', this)">✔ Đúng</button>
+          <button class="opt-btn" onclick="selectOpt('${qid}', '✗', this)">✗ Sai</button>
+        </div>
+        <div class="explain" id="exp_${qid}">${q.exp}</div>
+      </div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="card"><h2>Exercise 2: Listen and choose True (T) or False (F) (Nghe câu &amp; chọn)</h2>`;
+  t.ex2.forEach((q, i) => {
+    const qid = `ex2_${i}`;
+    html += `
+      <div class="q-item" id="box_${qid}">
+        <div class="q-title">
+          <span>Câu ${i+1}: ${q.visual}</span>
+          <button class="speak-btn" onclick="speakText('${q.audio.replace(/'/g, "\'")}', 0.95)">🔊 Nghe câu</button>
+          <button class="speak-btn slow" onclick="speakText('${q.audio.replace(/'/g, "\'")}', 0.65)">🐢 Nghe chậm</button>
+        </div>
+        <div class="options">
+          <button class="opt-btn" onclick="selectOpt('${qid}', 'True', this)">True (Đúng)</button>
+          <button class="opt-btn" onclick="selectOpt('${qid}', 'False', this)">False (Sai)</button>
+        </div>
+        <div class="explain" id="exp_${qid}">${q.exp}</div>
+      </div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="card"><h2>Exercise 3: Reorder the letters (Sắp xếp chữ cái thành từ đúng)</h2>`;
+  t.ex3.forEach((q, i) => {
+    const qid = `ex3_${i}`;
+    html += `
+      <div class="q-item" id="box_${qid}">
+        <div class="scramble-row">
+          <span class="emoji-big">${q.emoji}</span>
+          <span>Gợi ý chữ cái: <span class="scramble-letters">${q.hint}</span></span>
+          <input type="text" class="word-input" id="inp_${qid}" placeholder="Gõ từ tiếng Anh..." oninput="userAnswers['${qid}']=this.value.trim().toLowerCase()">
+          <button class="speak-btn" onclick="speakText('${q.ans}', 0.9)">🔊 Nghe từ mẫu</button>
+        </div>
+        <div class="explain" id="exp_${qid}">Đáp án đúng: <strong>${q.ans}</strong> (${q.exp})</div>
+      </div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="card"><h2>Exercise 4: Look and choose the correct word (Chọn từ đúng)</h2>`;
+  t.ex4.forEach((q, i) => {
+    const qid = `ex4_${i}`;
+    html += `
+      <div class="q-item" id="box_${qid}">
+        <div class="q-title"><span>Câu ${i+1}: ${q.prompt}</span></div>
+        <div class="options">
+          ${q.opts.map(o => `<button class="opt-btn" onclick="selectOpt('${qid}', '${o}', this)">${o}</button>`).join('')}
+        </div>
+        <div class="explain" id="exp_${qid}">${q.exp}</div>
+      </div>`;
+  });
+  html += `</div>`;
+
+  document.getElementById('quiz-container').innerHTML = html;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function selectOpt(qid, val, btn) {
+  userAnswers[qid] = val;
+  const parent = btn.parentElement;
+  parent.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+}
+
+function gradeQuiz() {
+  const t = currentTest;
+  let total = 0, correct = 0;
+
+  const checkList = (arr, prefix) => {
+    arr.forEach((q, i) => {
+      total++;
+      const qid = `${prefix}_${i}`;
+      const uVal = (userAnswers[qid] || "").toLowerCase();
+      const isOk = uVal === q.ans.toLowerCase();
+      if (isOk) correct++;
+
+      const box = document.getElementById(`box_${qid}`);
+      box.querySelectorAll('.opt-btn').forEach(b => {
+        if (b.textContent.includes(q.ans)) b.classList.add('correct');
+        else if (b.classList.contains('selected') && !isOk) b.classList.add('wrong');
+      });
+      const inp = document.getElementById(`inp_${qid}`);
+      if (inp) {
+        inp.style.borderColor = isOk ? '#16a34a' : '#dc2626';
+        inp.style.background = isOk ? '#dcfce7' : '#fee2e2';
+      }
+      document.getElementById(`exp_${qid}`).style.display = 'block';
+    });
+  };
+
+  checkList(t.ex1, 'ex1');
+  checkList(t.ex2, 'ex2');
+  checkList(t.ex3, 'ex3');
+  checkList(t.ex4, 'ex4');
+
+  const score10 = ((correct / total) * 10).toFixed(1);
+  const sBox = document.getElementById('score-box');
+  sBox.style.display = 'block';
+  document.getElementById('score-text').textContent = `🎉 Bé đạt ${score10} / 10 điểm (Đúng ${correct}/${total} câu)!`;
+  document.getElementById('score-msg').textContent = correct === total ? "Xuất sắc! Bé đã làm đúng toàn bộ các câu hỏi!" : "Bé hãy xem phần giải thích màu xanh ở từng câu để ôn tập thêm nhé!";
+  sBox.scrollIntoView({ behavior: 'smooth' });
+}
+
+loadPreset(0);
+    </script>
+    </body>
+    </html>
